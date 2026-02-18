@@ -1,0 +1,31 @@
+# Great Rod - 好钓竿
+# Cobblemon Item ID: cobblemon:great_rod
+
+name: "Great Rod"
+min-level: 15
+max-level: 40
+shiny-chance: 1.0
+
+# Pokemon list with weights
+# 宝可梦列表（带权重）
+pokemon-list:
+  magikarp: 80
+  gyarados: 10
+  goldeen: 50
+  seaking: 25
+  staryu: 40
+  starmie: 15
+  tentacool: 45
+  tentacruel: 8
+  psyduck: 40
+  golduck: 12
+  poliwag: 50
+  poliwhirl: 15
+  horsea: 35
+  seadra: 10
+  krabby: 40
+  kingler: 8
+  shellder: 30
+  cloyster: 5
+  chinchou: 25
+  lanturn: 8

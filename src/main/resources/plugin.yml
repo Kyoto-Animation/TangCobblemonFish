@@ -1,0 +1,26 @@
+name: TangCobblemonFish
+version: ${version}
+main: com.tangcobblemonfish.kyotoanimation.Main
+api-version: '1.21'
+author: TangCobblemon
+description: A Cobblemon fishing addon plugin for Arclight
+
+commands:
+  tangfish:
+    description: Main command for TangCobblemonFish
+    usage: /<command> [reload|help|stats]
+    permission: tangcobblemonfish.command
+    aliases:
+      - tfish
+      - tcf
+
+permissions:
+  tangcobblemonfish.command:
+    description: Allows using the main command
+    default: true
+  tangcobblemonfish.admin:
+    description: Admin permissions
+    default: op
+  tangcobblemonfish.reload:
+    description: Allows reloading the plugin
+    default: op

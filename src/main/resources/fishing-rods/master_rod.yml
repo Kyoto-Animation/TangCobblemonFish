@@ -1,0 +1,31 @@
+# Master Rod - 大师钓竿
+# Cobblemon Item ID: cobblemon:master_rod
+
+name: "Master Rod"
+min-level: 50
+max-level: 100
+shiny-chance: 3.0
+
+# Pokemon list with weights
+# 宝可梦列表（带权重）
+pokemon-list:
+  gyarados: 20
+  starmie: 15
+  tentacruel: 12
+  golduck: 15
+  poliwrath: 8
+  kingdra: 5
+  kingler: 10
+  cloyster: 8
+  lapras: 10
+  vaporeon: 5
+  slowbro: 12
+  slowking: 3
+  dewgong: 8
+  milotic: 3
+  walrein: 5
+  huntail: 4
+  gorebyss: 4
+  relicanth: 2
+  whiscash: 10
+  crawdaunt: 8

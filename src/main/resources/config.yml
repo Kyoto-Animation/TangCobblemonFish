@@ -1,0 +1,192 @@
+# TangCobblemonFish Configuration
+# TangCobblemonFish 配置文件
+
+# Debug mode - enables additional logging
+# 调试模式 - 启用额外日志
+debug: false
+
+# Language setting (zh, en)
+# 语言设置
+language: "zh"
+
+# Auto-save interval in minutes (0 to disable)
+# 自动保存间隔（分钟）
+auto-save-interval: 5
+
+# --------------------------------------------------
+# PVP Protection Settings
+# PVP 保护设置
+# --------------------------------------------------
+pvp-protection:
+  # Enable PVP cooldown check before fishing
+  # 启用钓鱼前 PVP 冷却检测
+  enabled: true
+  # Cooldown time in seconds (player must wait after PVP combat)
+  # 冷却时间（秒）- PVP 战斗后需等待的时间
+  cooldown: 30
+  # Message shown when player is in PVP cooldown
+  # PVP 冷却中的提示消息
+  message: "&c你正处于 PVP 冷却中，还需等待 %time% 秒才能钓鱼！"
+
+# --------------------------------------------------
+# Hologram Settings
+# 全息显示设置
+# --------------------------------------------------
+hologram:
+  # Enable hologram display when fishing
+  # 启用钓鱼时的全息显示
+  enabled: true
+  # Text shown while fishing (before catching anything)
+  # 钓鱼中显示的文本（会跟随玩家移动）
+  fishing-text:
+    - "&b&l钓鱼中..."
+    - "&7请耐心等待..."
+  # Display duration in ticks after catching (20 ticks = 1 second)
+  # 钓到后显示时长（tick）
+  duration: 60
+  # Hologram lines when caught (use %pokemon%, %level%, %shiny% placeholders)
+  # 钓到时显示的内容（支持占位符）
+  lines:
+    - "&6&l钓到了！"
+    - "&e%pokemon% &7Lv.%level%"
+    - "%shiny%"
+  # Shiny text (shown when pokemon is shiny)
+  # 闪光宝可梦显示文本
+  shiny-text: "&b&l★ 闪光 ★"
+  # Non-shiny text (empty = not shown)
+  # 非闪光显示文本（留空则不显示）
+  normal-text: ""
+  # Vertical offset from player
+  # 垂直偏移
+  offset-y: 2.5
+
+# --------------------------------------------------
+# Fishing Protection Settings
+# 钓鱼保护设置
+# --------------------------------------------------
+fishing-protection:
+  # Enable protection during fishing (prevent damage and interaction)
+  # 启用钓鱼期间的保护（防止伤害和交互）
+  # Protection lasts from cast to reel (entire fishing process)
+  # 保护持续整个钓鱼过程（从抛竿到收竿）
+  enabled: true
+  # Message shown when protection starts
+  # 保护开始时的提示
+  start-message: "&a钓鱼保护已激活！"
+  # Message shown when protection ends
+  # 保护结束时的提示
+  end-message: "&7钓鱼保护已结束。"
+
+# --------------------------------------------------
+# Legendary Pokemon Protection Settings
+# 神兽保护设置
+# --------------------------------------------------
+legendary-protection:
+  # Enable legendary pokemon protection
+  # 启用神兽保护机制
+  # When enabled, legendary pokemon will disappear after the protection period
+  # 启用后，神兽在保护期结束后会消失
+  enabled: true
+  # Protection duration in seconds (default: 120 seconds = 2 minutes)
+  # 保护时长（秒）
+  duration: 120
+  # Message shown when legendary pokemon appears
+  # 神兽出现时的提示消息
+  # Placeholders: %pokemon%, %time%
+  start-message: "&6&l★ 神兽降临 ★ &e%pokemon% &f你有 &c%time%秒 &f时间捕获！"
+  # Message shown when legendary pokemon disappears
+  # 神兽消失时的提示消息
+  # Placeholders: %pokemon%
+  expire-message: "&c神兽 %pokemon% 已消失..."
+  # List of legendary pokemon (lowercase, use underscore for spaces)
+  # 神兽列表（小写，空格用下划线代替）
+  pokemon-list:
+    - "articuno"
+    - "zapdos"
+    - "moltres"
+    - "mewtwo"
+    - "mew"
+    - "raikou"
+    - "entei"
+    - "suicune"
+    - "lugia"
+    - "ho-oh"
+    - "celebi"
+    - "regirock"
+    - "regice"
+    - "registeel"
+    - "latias"
+    - "latios"
+    - "kyogre"
+    - "groudon"
+    - "rayquaza"
+    - "jirachi"
+    - "deoxys"
+    - "uxie"
+    - "mesprit"
+    - "azelf"
+    - "dialga"
+    - "palkia"
+    - "heatran"
+    - "regigigas"
+    - "giratina"
+    - "cresselia"
+    - "darkrai"
+    - "shaymin"
+    - "arceus"
+    - "victini"
+    - "cobalion"
+    - "terrakion"
+    - "virizion"
+    - "tornadus"
+    - "thundurus"
+    - "reshiram"
+    - "zekrom"
+    - "landorus"
+    - "kyurem"
+    - "keldeo"
+    - "meloetta"
+    - "genesect"
+    - "xerneas"
+    - "yveltal"
+    - "zygarde"
+    - "diancie"
+    - "hoopa"
+    - "volcanion"
+    - "tapu_koko"
+    - "tapu_lele"
+    - "tapu_bulu"
+    - "tapu_fini"
+    - "cosmog"
+    - "cosmoem"
+    - "solgaleo"
+    - "lunala"
+    - "nihilego"
+    - "buzzwole"
+    - "pheromosa"
+    - "xurkitree"
+    - "celesteela"
+    - "kartana"
+    - "guzzlord"
+    - "necrozma"
+    - "magearna"
+    - "marshadow"
+    - "poipole"
+    - "naganadel"
+    - "stakataka"
+    - "blacephalon"
+    - "zeraora"
+    - "meltan"
+    - "melmetal"
+    - "zacian"
+    - "zamazenta"
+    - "eternatus"
+    - "kubfu"
+    - "urshifu"
+    - "zarude"
+    - "regieleki"
+    - "regidrago"
+    - "glastrier"
+    - "spectrier"
+    - "calyrex"
+    - "enamorus"

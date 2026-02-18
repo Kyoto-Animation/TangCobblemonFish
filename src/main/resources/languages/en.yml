@@ -1,0 +1,10 @@
+# English Language File
+# 英文语言文件
+
+fishing_success=You caught a %pokemon% (Level %level%)!
+fishing_shiny=It's shiny! %pokemon% (Level %level%)!
+not_fishable=This fishing rod can't catch Cobblemon!
+config_reloaded=Configuration reloaded
+no_permission=You don't have permission to do this
+invalid_args=Invalid arguments
+player_only=This command can only be executed by a player

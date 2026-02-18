@@ -1,0 +1,27 @@
+# Ultra Rod - 高级钓竿
+# Cobblemon Item ID: cobblemon:ultra_rod
+
+name: "Ultra Rod"
+min-level: 30
+max-level: 60
+shiny-chance: 1.5
+
+# Pokemon list with weights
+# 宝可梦列表（带权重）
+pokemon-list:
+  gyarados: 25
+  seaking: 30
+  starmie: 20
+  tentacruel: 15
+  golduck: 18
+  poliwhirl: 25
+  seadra: 15
+  kingler: 12
+  cloyster: 10
+  lanturn: 12
+  lapras: 8
+  vaporeon: 5
+  slowbro: 15
+  dewgong: 10
+  qwilfish: 20
+  mantine: 8

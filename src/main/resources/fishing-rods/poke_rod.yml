@@ -1,0 +1,22 @@
+# Poke Rod - 基础钓竿
+# Cobblemon Item ID: cobblemon:poke_rod
+
+name: "Poke Rod"
+min-level: 1
+max-level: 20
+shiny-chance: 0.5
+
+# Pokemon list with weights
+# 宝可梦列表（带权重）
+# 权重越高，钓到的概率越大
+pokemon-list:
+  magikarp: 100
+  goldeen: 60
+  staryu: 40
+  tentacool: 50
+  psyduck: 45
+  poliwag: 55
+  horsea: 35
+  krabby: 45
+  shellder: 30
+  chinchou: 25

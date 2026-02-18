@@ -1,0 +1,10 @@
+# Chinese Language File
+# 中文语言文件
+
+fishing_success=你钓到了 %pokemon% (等级 %level%)！
+fishing_shiny=★ 闪光宝可梦！%pokemon% (等级 %level%)！
+not_fishable=这个钓竿无法钓到宝可梦！
+config_reloaded=配置已重新加载
+no_permission=你没有权限执行此操作
+invalid_args=无效的参数
+player_only=此命令只能由玩家执行
